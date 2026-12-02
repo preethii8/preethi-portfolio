@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <!-- SEO: page title and description (edit these if your target role changes) -->
+  <title>Preethi S | Technical Support Engineer (L1/L2) | Linux &amp; Systems Support</title>
+  <meta name="description" content="Preethi S is a Technical Support Engineer with about 1.5 years of L1/L2 experience, hands-on RHEL 9 server administration, ITIL incident management, root cause analysis and Ansible/Jenkins automation. Based in Coimbatore, India." />
+  <meta name="author" content="Preethi S" />
+  <meta name="theme-color" content="#0b1020" />
+
+  <!-- Open Graph (link previews when you share the site) -->
+  <meta property="og:title" content="Preethi S | Technical Support Engineer" />
+  <meta property="og:description" content="L1/L2 technical support, Linux server administration and automation. View projects and experience." />
+  <meta property="og:type" content="website" />
+
+  <!-- Tiny inline favicon so the browser never requests a missing file -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236366f1'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EPS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Free fonts and icons. If you are offline, the site still works with system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+/* =====================================================
+   Preethi S - Portfolio styles
+   Sections: 1 Variables | 2 Base | 3 Layout | 4 Header
+   5 Hero | 6 Sections | 7 Cards | 8 Timeline | 9 Contact
+   10 Footer and extras | 11 Animations | 12 Responsive
+   ===================================================== */
+
+/* ---------- 1. VARIABLES (change colors here) ---------- */
+:root {
+  --bg: #0b1020;            /* page background */
+  --bg-alt: #0e1530;        /* alternate section background */
+  --surface: #121a35;       /* cards */
+  --surface-2: #19234a;     /* hover / inputs */
+  --border: rgba(148, 163, 255, 0.14);
+  --text: #e7eaf6;
+  --muted: #9aa3c7;
+  --accent: #6366f1;        /* purple-blue */
+  --accent-2: #38bdf8;      /* light blue */
+  --grad: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --header-h: 68px;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ---------- 2. BASE ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;                 /* smooth section scrolling */
+  scroll-padding-top: var(--header-h);     /* keeps headings below the sticky header */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--accent-2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 0; }
+p { margin: 0 0 1rem; }
+
+/* Visible focus ring for keyboard users */
+:focus-visible {
+  outline: 3px solid var(--accent-2);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute; left: 12px; top: -60px;
+  background: var(--accent); color: #fff; padding: 10px 16px;
+  border-radius: 8px; z-index: 200; transition: top 0.2s;
+}
+.skip-link:focus { top: 12px; }
+
+/* ---------- 3. LAYOUT ---------- */
+.container { width: min(1120px, 92%); margin-inline: auto; }
+.section { padding: 96px 0; }
+.section.alt { background: var(--bg-alt); }
+
+.section-head { margin-bottom: 44px; max-width: 720px; }
+.kicker {
+  display: inline-block; margin-bottom: 10px;
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.section-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); font-weight: 800; }
+.lead { margin-top: 14px; color: var(--muted); font-size: 1.05rem; }
+.muted { color: var(--muted); }
+
+/* ---------- 4. HEADER / NAV ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(11, 16, 32, 0.78);
+  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+.site-header.scrolled { border-color: var(--border); box-shadow: 0 6px 24px rgba(0,0,0,0.3); }
+
+.nav { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); }
+
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; }
+.brand:hover { text-decoration: none; }
+.brand-mark {
+  display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px;
+  background: var(--grad); color: #fff; font-size: 0.85rem; font-weight: 800;
+}
+
+.nav-links { display: flex; align-items: center; gap: 4px; }
+.nav-link {
+  display: block; padding: 8px 12px; border-radius: 8px;
+  color: var(--muted); font-size: 0.92rem; font-weight: 500;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-link:hover { color: var(--text); background: rgba(255,255,255,0.05); text-decoration: none; }
+.nav-link.active { color: #fff; background: rgba(99, 102, 241, 0.22); }
+.nav-cta { border: 1px solid var(--accent); color: #fff; margin-left: 6px; }
+
+/* Hamburger button (mobile only) */
+.nav-toggle {
+  display: none; width: 44px; height: 44px; border: 0; border-radius: 10px;
+  background: transparent; cursor: pointer; padding: 0;
+  flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+}
+.nav-toggle .bar { width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: transform 0.3s, opacity 0.3s; }
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ---------- 5. HERO ---------- */
+.hero { position: relative; overflow: hidden; padding: 90px 0 100px; }
+.blob { position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.35; pointer-events: none; }
+.blob-1 { width: 420px; height: 420px; background: #6366f1; top: -120px; left: -100px; animation: float 12s ease-in-out infinite; }
+.blob-2 { width: 380px; height: 380px; background: #38bdf8; bottom: -140px; right: -80px; animation: float 14s ease-in-out infinite reverse; }
+
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.3fr 0.9fr; gap: 56px; align-items: center; }
+.eyebrow { color: var(--accent-2); font-weight: 600; letter-spacing: 0.04em; margin-bottom: 6px; }
+.hero h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 800; letter-spacing: -0.02em; }
+.role { margin: 14px 0 18px; font-size: clamp(1.05rem, 2.2vw, 1.35rem); font-weight: 600; color: #cfd6f5; }
+.role-sep { color: var(--accent); margin: 0 6px; }
+.hero-intro { color: var(--muted); font-size: 1.05rem; max-width: 56ch; }
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 24px; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; cursor: pointer;
+  padding: 13px 24px; border-radius: 12px; border: 1px solid transparent;
+  font: inherit; font-weight: 600; font-size: 0.97rem;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.btn:hover { transform: translateY(-2px); text-decoration: none; }
+.btn-primary { background: var(--grad); color: #fff; box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35); }
+.btn-primary:hover { box-shadow: 0 12px 30px rgba(99, 102, 241, 0.5); }
+.btn-ghost { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-ghost:hover { background: rgba(255,255,255,0.06); border-color: var(--accent); }
+.btn-sm { padding: 10px 18px; font-size: 0.9rem; }
+
+.social { display: flex; flex-wrap: wrap; gap: 12px; }
+.social a {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 10px;
+  color: var(--muted); border: 1px solid var(--border); font-size: 0.9rem; transition: all 0.2s;
+}
+.social a:hover { color: #fff; border-color: var(--accent); background: rgba(99,102,241,0.15); text-decoration: none; transform: translateY(-2px); }
+.social.small a { padding: 8px 11px; }
+
+/* Profile visual */
+.hero-visual { display: flex; flex-direction: column; align-items: center; gap: 26px; }
+.avatar-ring { padding: 6px; border-radius: 50%; background: var(--grad); box-shadow: 0 20px 50px rgba(99,102,241,0.35); }
+.avatar {
+  width: clamp(190px, 26vw, 260px); aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+  background: var(--surface); display: grid; place-items: center;
+  font-size: clamp(3rem, 7vw, 4.4rem); font-weight: 800;
+  border: 6px solid var(--bg);
+}
+.avatar span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; max-width: 360px; }
+.hero-stats li {
+  text-align: center; padding: 12px 6px; border-radius: 12px;
+  background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+}
+.hero-stats strong { display: block; font-size: 1.15rem; }
+.hero-stats span { font-size: 0.72rem; color: var(--muted); }
+
+/* ---------- 6. ABOUT / EDUCATION ---------- */
+.about-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 36px; align-items: start; }
+.about-text p { color: #c3cae8; font-size: 1.03rem; }
+.about-card { padding: 26px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }
+.about-card h3 { margin-bottom: 16px; font-size: 1.1rem; }
+
+.facts li { display: flex; gap: 14px; align-items: flex-start; padding: 9px 0; color: #c3cae8; word-break: break-word; }
+.facts i { color: var(--accent-2); width: 20px; margin-top: 4px; text-align: center; }
+
+.edu-card { display: flex; gap: 20px; align-items: center; }
+.edu-icon {
+  flex: none; display: grid; place-items: center; width: 60px; height: 60px; border-radius: 16px;
+  background: rgba(99,102,241,0.18); color: var(--accent-2); font-size: 1.5rem;
+}
+.edu-card h3 { font-size: 1.2rem; margin-bottom: 4px; }
+.meta { display: flex; flex-wrap: wrap; gap: 18px; margin: 10px 0 0; color: var(--muted); font-size: 0.93rem; }
+.meta i { color: var(--accent-2); margin-right: 6px; }
+
+/* ---------- 7. CARDS, SKILLS, PROJECTS, ACHIEVEMENTS ---------- */
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 28px; box-shadow: var(--shadow);
+  transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+.card:hover { transform: translateY(-4px); border-color: rgba(99,102,241,0.5); }
+
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+.skill-card h3 { display: flex; align-items: center; gap: 12px; font-size: 1.05rem; margin-bottom: 18px; }
+.skill-card h3 i { color: var(--accent-2); font-size: 1.15rem; width: 26px; text-align: center; }
+
+.badges { display: flex; flex-wrap: wrap; gap: 9px; }
+.badges li {
+  padding: 6px 12px; border-radius: 999px; font-size: 0.83rem; font-weight: 500;
+  background: rgba(99,102,241,0.14); border: 1px solid rgba(99,102,241,0.3); color: #d6dbff;
+  transition: background 0.2s, transform 0.2s;
+}
+.badges li:hover { background: rgba(99,102,241,0.3); transform: translateY(-2px); }
+.badges.compact { margin: 18px 0 22px; }
+.badges.compact li { font-size: 0.78rem; padding: 4px 10px; }
+
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; max-width: 760px; }
+.project-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+.project-icon {
+  display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px;
+  background: var(--grad); color: #fff; font-size: 1.3rem;
+}
+.tag { padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; color: var(--accent-2); border: 1px solid var(--border); }
+.project-card h3 { font-size: 1.25rem; margin-bottom: 12px; }
+.project-card p { color: #c3cae8; }
+.mini-title { margin: 18px 0 8px; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-2); }
+.project-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+.bullets li { position: relative; padding-left: 20px; margin-bottom: 10px; color: #c3cae8; }
+.bullets li::before {
+  content: ""; position: absolute; left: 0; top: 0.7em; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--grad);
+}
+.bullets.small li { font-size: 0.95rem; }
+
+.ach-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; margin-bottom: 26px; }
+.ach-number {
+  display: block; font-size: 2.8rem; font-weight: 800; line-height: 1; margin-bottom: 12px;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.ach-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.ach-card p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+
+.cert-placeholder { display: flex; gap: 18px; align-items: center; border-style: dashed; }
+.cert-placeholder > i { font-size: 1.8rem; color: var(--accent-2); }
+.cert-placeholder h3 { margin-bottom: 4px; }
+.cert-placeholder p { margin: 0; }
+
+/* ---------- 8. TIMELINE ---------- */
+.timeline { position: relative; padding-left: 34px; }
+.timeline::before {
+  content: ""; position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px;
+  background: linear-gradient(to bottom, var(--accent), transparent);
+}
+.timeline-item { position: relative; margin-bottom: 28px; }
+.timeline-item .dot {
+  position: absolute; left: -34px; top: 30px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--bg-alt); border: 4px solid var(--accent); box-shadow: 0 0 0 5px rgba(99,102,241,0.18);
+}
+.exp-head { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 18px; }
+.exp-head h3 { font-size: 1.2rem; }
+.company { margin: 4px 0 0; color: #cfd6f5; font-weight: 600; }
+.company .muted { font-weight: 400; }
+.date-pill {
+  align-self: flex-start; padding: 6px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+  background: rgba(56,189,248,0.12); color: var(--accent-2); border: 1px solid rgba(56,189,248,0.3); white-space: nowrap;
+}
+
+/* ---------- 9. CONTACT ---------- */
+.contact-grid { display: grid; grid-template-columns: 0.9fr 1.3fr; gap: 36px; align-items: start; }
+.contact-info .facts li { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.contact-info a { color: #cfd6f5; }
+
+.contact-form { display: grid; gap: 18px; }
+.field label { display: block; margin-bottom: 7px; font-weight: 600; font-size: 0.9rem; }
+.field input, .field textarea {
+  width: 100%; padding: 13px 14px; border-radius: 10px; font: inherit; color: var(--text);
+  background: var(--bg); border: 1px solid var(--border); transition: border-color 0.2s, box-shadow 0.2s;
+}
+.field textarea { resize: vertical; min-height: 130px; }
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(99,102,241,0.3); }
+.field.invalid input, .field.invalid textarea { border-color: #f87171; }
+.error { margin: 6px 0 0; min-height: 1.1em; font-size: 0.82rem; color: #fca5a5; }
+
+.contact-form .btn { justify-self: start; }
+.form-status { margin: 0; font-weight: 600; }
+.form-status.ok { color: #86efac; }
+.form-status.fail { color: #fca5a5; }
+.form-note { margin: 0; padding: 14px; border-radius: 10px; font-size: 0.84rem; color: var(--muted); background: rgba(255,255,255,0.04); border: 1px dashed var(--border); }
+
+/* ---------- 10. FOOTER / BACK TO TOP ---------- */
+.site-footer { border-top: 1px solid var(--border); padding: 26px 0; background: var(--bg); }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.footer-inner p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.to-top {
+  position: fixed; right: 22px; bottom: 22px; width: 48px; height: 48px; border: 0; border-radius: 14px;
+  background: var(--grad); color: #fff; font-size: 1.05rem; cursor: pointer; z-index: 90;
+  box-shadow: 0 10px 26px rgba(99,102,241,0.45);
+  opacity: 0; transform: translateY(12px); transition: opacity 0.3s, transform 0.3s;
+}
+.to-top.show { opacity: 1; transform: none; }
+.to-top[hidden] { display: none; }
+
+/* ---------- 11. ANIMATIONS ---------- */
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(28px); } }
+
+/* Scroll reveal: only hides content when JavaScript is running (html.js) */
+.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .reveal.visible { opacity: 1; transform: none; }
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- 12. RESPONSIVE ---------- */
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: 1fr; text-align: center; }
+  .hero-intro { margin-inline: auto; }
+  .hero-actions, .social { justify-content: center; }
+  .hero-visual { order: -1; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 820px) {
+  .nav-toggle { display: flex; }
+  .nav-links {
+    position: absolute; top: var(--header-h); left: 0; right: 0; flex-direction: column; align-items: stretch;
+    padding: 14px 4%; gap: 4px; background: rgba(11,16,32,0.97); border-bottom: 1px solid var(--border);
+    max-height: 0; overflow: hidden; opacity: 0; visibility: hidden;
+    transition: max-height 0.35s, opacity 0.25s, visibility 0.25s;
+  }
+  .nav-links.open { max-height: 540px; opacity: 1; visibility: visible; }
+  .nav-link { padding: 12px 14px; }
+  .nav-cta { margin: 6px 0 0; text-align: center; }
+}
+
+@media (max-width: 560px) {
+  .section { padding: 72px 0; }
+  .card { padding: 22px; }
+  .edu-card { flex-direction: column; align-items: flex-start; }
+  .skills-grid, .projects-grid { grid-template-columns: 1fr; }
+  .timeline { padding-left: 28px; }
+  .timeline-item .dot { left: -28px; }
+  .footer-inner { justify-content: center; text-align: center; }
+}
+
+:root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html { scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px)); }
+.site-header { top: env(safe-area-inset-top, 0px); }
+.to-top { bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
+.facts i { display: none; }
+.hero-stats, .edu-icon, .project-icon { font-size: inherit; }
+</style>
+
+  <!-- Marks that JavaScript is available, so scroll-reveal animations only hide content when they can run -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Accessibility: lets keyboard users skip the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Preethi S, back to home">
+        <span class="brand-mark">PS</span>
+        <span class="brand-name">Preethi S</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I’m</p>
+          <h1 id="hero-title">Preethi S</h1>
+          <p class="role">Technical Support Engineer <span class="role-sep">|</span> L1/L2 &amp; Linux Systems Support</p>
+          <p class="hero-intro">
+            I own, investigate and resolve customer technical issues, and escalate product problems
+            to engineering with clear root causes. I back that up with hands-on RHEL 9 server
+            administration, ITIL-aligned incident handling and Ansible/Jenkins automation.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work </a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <ul class="social" aria-label="Professional links">
+            <li><a href="https://github.com/preethii8" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)"><span>GitHub</span></a></li>
+            <li><a href="https://www.linkedin.com/in/preethi-selvarajan-2ba31b235/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)"><span>LinkedIn</span></a></li>
+            <li><a href="mailto:preethiiselvarajan@gmail.com" aria-label="Send an email"><span>Email</span></a></li>
+          </ul>
+        </div>
+
+        <!-- PROFILE PHOTO: shows initials until you add a photo (see README steps). -->
+        <div class="hero-visual reveal" aria-hidden="false">
+          <div class="avatar-ring">
+            <div class="avatar" id="avatar" role="img" aria-label="Profile photo placeholder: initials PS">
+              <!-- To use a photo, replace the span below with:
+                   <img src="assets/profile.jpg" alt="Preethi S" /> -->
+              <span>PS</span>
+            </div>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>~1.5 yrs</strong><span>L1/L2 support</span></li>
+            <li><strong>95%</strong><span>SLA target met</span></li>
+            <li><strong>30%</strong><span>fewer escalations</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">About Me</p>
+          <h2 id="about-title">Support engineer with a systems mindset</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I am a technical support engineer with about 1.5 years of L1/L2 experience owning,
+              investigating and resolving customer technical issues, and escalating potential
+              product issues to engineering.
+            </p>
+            <p>
+              Outside of tickets, I run a virtualized RHEL 9 lab where I practise user and group
+              management, access control (file permissions and sudo policies), system services,
+              monitoring, and disk, kernel and memory health checks, all automated with Ansible
+              and Jenkins.
+            </p>
+            <p>
+              My networking knowledge covers TCP/IP, DNS, DHCP and HTTP/HTTPS, and I work with ITIL
+              incident management and root cause analysis. I am keen to build proficiency in
+              Windows Server, Hyper-V and Azure through training.
+            </p>
+          </div>
+          <aside class="about-card reveal" aria-label="Quick facts">
+            <h3>Quick Facts</h3>
+            <ul class="facts">
+              <li><span>Coimbatore, Tamil Nadu, India</span></li>
+              <li><span>Technical Support Engineer (L1/L2)</span></li>
+              <li><span>RHEL 9 lab, Ansible and Jenkins</span></li>
+              <li><span>Phone, email and chat support</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section alt" id="education" aria-labelledby="edu-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Education</p>
+          <h2 id="edu-title">Academic background</h2>
+        </div>
+        <article class="card edu-card reveal">
+          <div class="edu-icon" aria-hidden="true"></div>
+          <div>
+            <h3>Bachelor of Engineering, Electronics and Communication Engineering</h3>
+            <p class="muted">KPR Institute of Engineering and Technology</p>
+            <p class="meta"><span> Jan 2020 – Jan 2024</span>
+              <span> 79.99%</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <!-- Only skills listed on the resume appear here. To add one, copy a <li> inside the right group. -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Technical Skills</p>
+          <h2 id="skills-title">Tools and technologies I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3> Technical Support</h3>
+            <ul class="badges">
+              <li>L1/L2 Technical Support</li><li>Customer Technical Issue Resolution</li><li>ITIL Incident Management</li>
+              <li>SLA Compliance</li><li>Escalation Management</li><li>Incident Triage</li>
+              <li>Root Cause Analysis</li><li>Phone, Email and Chat Support</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3> Server and Access Management</h3>
+            <ul class="badges">
+              <li>User and Group Management</li><li>File Permissions</li><li>Sudo Policies</li>
+              <li>User Access Management</li><li>System Services</li><li>System Monitoring</li>
+              <li>Disk, Kernel and Memory Health Checks</li><li>Patch Management</li><li>Basic Linux Security</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3> Operating Systems and Virtualization</h3>
+            <ul class="badges">
+              <li>Red Hat Enterprise Linux (RHEL 9)</li><li>Ubuntu</li><li>Windows</li><li>Oracle VirtualBox</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3> Networking</h3>
+            <ul class="badges">
+              <li>TCP/IP</li><li>DNS</li><li>DHCP</li><li>HTTP/HTTPS</li>
+              <li>LAN/WAN Fundamentals</li><li>Firewalld</li><li>IPTables</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3> Troubleshooting and Collaboration</h3>
+            <ul class="badges">
+              <li>Network and Connectivity Troubleshooting</li><li>Application Support</li><li>MQTT</li>
+              <li>Knowledge Sharing</li><li>Documentation</li><li>SOPs</li>
+              <li>EasyTicket</li><li>MS Excel</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3> Cloud, Automation and Programming</h3>
+            <ul class="badges">
+              <li>AWS EC2</li><li>AWS S3</li><li>Ansible</li><li>Jenkins</li>
+              <li>Bash</li><li>Python (basic)</li><li>Git</li><li>GitHub</li><li>SQL</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section alt" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Experience</p>
+          <h2 id="exp-title">Where I have worked</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="dot" aria-hidden="true"></span>
+            <article class="card">
+              <header class="exp-head">
+                <div>
+                  <h3>Associate Support Engineer</h3>
+                  <p class="company">Greenbotz Platform Pvt Ltd <span class="muted">· Coimbatore, India</span></p>
+                </div>
+                <span class="date-pill">Jun 2026 – Oct 2026</span>
+              </header>
+              <ul class="bullets">
+                <li>Owned and resolved customer technical issues on a Building Management System and the BiomeX iOS/Android application, documenting root causes and fixes while investigating offline-device, MQTT configuration and HTTP/HTTPS connectivity problems with network troubleshooting tools and practices.</li>
+                <li>Identified potential product issues in smart intercom and ANPR camera faults and escalated them to engineering teams with timely follow-up.</li>
+                <li>Collaborated across customer, field and engineering teams on device installation, configuration and commissioning, and supported customers by phone and email.</li>
+                <li>Wrote up root cause analyses, shared resolutions with the team and prioritized L1/L2 tickets from logging to closure within SLA targets using ITIL-aligned processes.</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="dot" aria-hidden="true"></span>
+            <article class="card">
+              <header class="exp-head">
+                <div>
+                  <h3>Seller Support Associate</h3>
+                  <p class="company">Sutherland Global Services Pvt Ltd <span class="muted">· Chennai, India</span></p>
+                </div>
+                <span class="date-pill">Feb 2025 – Mar 2026</span>
+              </header>
+              <ul class="bullets">
+                <li>Reduced client escalations by 30% by owning and resolving seller account, product listing and platform issues accurately over email and chat, while exceeding client service quality benchmarks.</li>
+                <li>Met a 95% SLA target while handling about 35 chats per day, tracking cases in a ticketing tool (EasyTicket).</li>
+                <li>Kept quality consistent with accurate case notes, SOP/ITIL-style adherence, clear prioritization and escalation of complex incidents.</li>
+                <li>Guided junior colleagues through knowledge sharing and tracked performance trends in MS Excel.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <!-- To add a project, copy one <article class="card project-card"> block and edit the text and links. -->
+    <section class="section" id="projects" aria-labelledby="proj-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Featured Projects</p>
+          <h2 id="proj-title">Things I have built</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <span class="project-icon" aria-hidden="true"></span>
+              <span class="tag">Lab project</span>
+            </div>
+            <h3>Automated Linux Security Patch Management using Ansible and Jenkins</h3>
+            <p>
+              An automated patching pipeline for a RHEL 9 lab server. Ansible playbooks apply
+              security updates, and a Jenkins pipeline runs them over SSH with health checks
+              before and after patching.
+            </p>
+            <h4 class="mini-title">Key outcomes</h4>
+            <ul class="bullets small">
+              <li>Automated security updates on a RHEL 9 lab server with a complete pipeline run and zero failed tasks.</li>
+              <li>Verified server health before and after patching: pre-patching checks, disk-space validation, conditional reboot, and post-patching kernel, disk and memory verification.</li>
+              <li>Validated patch installation and reboot end to end.</li>
+            </ul>
+            <ul class="badges compact" aria-label="Technologies used">
+              <li>RHEL 9</li><li>Ansible</li><li>Jenkins</li><li>YAML</li><li>Bash</li><li>SSH</li><li>DNF</li><li>Oracle VirtualBox</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-primary btn-sm" href="https://github.com/preethii8/Automated-Patch-Management-Ansible-Jenkins" target="_blank" rel="noopener noreferrer" aria-label="View the project on GitHub (opens in a new tab)">
+                 View on GitHub
+              </a>
+              <!-- No live demo: this is a server-side lab project, so there is no demo link. -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section alt" id="achievements" aria-labelledby="ach-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Certifications and Achievements</p>
+          <h2 id="ach-title">Results I am proud of</h2>
+        </div>
+
+        <div class="ach-grid">
+          <article class="card ach-card reveal">
+            <span class="ach-number">30%</span>
+            <h3>Fewer client escalations</h3>
+            <p>Reduced client escalations while exceeding service quality benchmarks at Sutherland Global Services.</p>
+          </article>
+          <article class="card ach-card reveal">
+            <span class="ach-number">95%</span>
+            <h3>SLA target met</h3>
+            <p>Met a 95% SLA target while handling about 35 chats per day.</p>
+          </article>
+          <article class="card ach-card reveal">
+            <span class="ach-number">0</span>
+            <h3>Failed pipeline tasks</h3>
+            <p>Completed an end-to-end Ansible and Jenkins patching run with zero failed tasks.</p>
+          </article>
+        </div>
+
+        <!-- Your resume lists no certifications, so this is a clear placeholder. Replace or delete it. -->
+        <div class="card cert-placeholder reveal">
+          🏅
+          <div>
+            <h3>Certifications</h3>
+            <p class="muted">[Add certifications here once you earn them, for example a Linux or ITIL certification]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Let’s talk</h2>
+          <p class="lead">I am open to technical support, Linux and systems roles. Send a message or reach out directly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <ul class="facts">
+              <li><a href="mailto:preethiiselvarajan@gmail.com">preethiiselvarajan@gmail.com</a></li>
+              <li><a href="tel:+917871044134">+91 78710 44134</a></li>
+              <li><span>Coimbatore, Tamil Nadu, India</span></li>
+              <li><a href="https://www.linkedin.com/in/preethi-selvarajan-2ba31b235/" target="_blank" rel="noopener noreferrer">linkedin.com/in/preethi-selvarajan-2ba31b235</a></li>
+              <li><a href="https://github.com/preethii8" target="_blank" rel="noopener noreferrer">github.com/preethii8</a></li>
+            </ul>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm" novalidate aria-label="Contact form">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" />
+              <p class="error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" />
+              <p class="error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required aria-describedby="subject-error" />
+              <p class="error" id="subject-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+            <p class="form-note">
+              <strong>Note:</strong> A static website cannot send email by itself. Until you connect a
+              backend or a free form service (such as Formspree or Netlify Forms, see the README),
+              this form opens your email app with the message ready to send.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Preethi S. All rights reserved.</p>
+      <ul class="social small" aria-label="Footer links">
+        <li><a href="https://github.com/preethii8" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/preethi-selvarajan-2ba31b235/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a></li>
+        <li><a href="mailto:preethiiselvarajan@gmail.com" aria-label="Email">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button (shown after scrolling down) -->
+  <button class="to-top" id="toTop" aria-label="Back to top" hidden>
+    
+  </button>
+
+  <script>
+/* =====================================================
+   Preethi S - Portfolio behaviour
+   1 Settings | 2 Year | 3 Mobile menu | 4 Smooth scroll
+   5 Active link | 6 Scroll reveal | 7 Header + back-to-top
+   8 Contact form
+   Everything is wrapped so a missing element never causes an error.
+   ===================================================== */
+(function () {
+  "use strict";
+
+  /* ---------- 1. SETTINGS (edit these) ---------- */
+  // Paste a free form-service URL here (for example a Formspree endpoint such as
+  // "https://formspree.io/f/yourFormId") to receive real emails.
+  // Leave it empty and the form opens your email app instead.
+  var FORM_ENDPOINT = "";
+  var CONTACT_EMAIL = "preethiiselvarajan@gmail.com";
+
+  /* Small helpers */
+  var $ = function (selector, scope) { return (scope || document).querySelector(selector); };
+  var $$ = function (selector, scope) { return Array.prototype.slice.call((scope || document).querySelectorAll(selector)); };
+
+  /* ---------- 2. FOOTER YEAR ---------- */
+  var yearEl = $("#year");
+  if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+  /* ---------- 3. MOBILE NAVIGATION ---------- */
+  var navToggle = $("#navToggle");
+  var navLinks = $("#navLinks");
+
+  function setMenu(open) {
+    if (!navToggle || !navLinks) { return; }
+    navLinks.classList.toggle("open", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+
+  if (navToggle && navLinks) {
+    navToggle.addEventListener("click", function () {
+      setMenu(navToggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    // Close with the Escape key (and return focus to the button)
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && navLinks.classList.contains("open")) {
+        setMenu(false);
+        navToggle.focus();
+      }
+    });
+
+    // Close when clicking outside the menu
+    document.addEventListener("click", function (e) {
+      if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !navToggle.contains(e.target)) {
+        setMenu(false);
+      }
+    });
+  }
+
+  /* ---------- 4. SMOOTH SCROLL for in-page links ---------- */
+  // CSS already smooths scrolling; this also closes the mobile menu and moves keyboard focus.
+  $$('a[href^="#"]').forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      var id = link.getAttribute("href");
+      if (!id || id === "#") { return; }
+      var target = document.getElementById(id.slice(1));
+      if (!target) { return; }
+      e.preventDefault();
+      setMenu(false);
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (history.pushState) { history.pushState(null, "", id); }
+      // Let screen readers and keyboard users land on the new section
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    });
+  });
+
+  /* ---------- 5. ACTIVE NAVIGATION HIGHLIGHT ---------- */
+  var sections = $$("main section[id]");
+  var navAnchors = $$(".nav-link");
+
+  function highlight(id) {
+    navAnchors.forEach(function (a) {
+      var isActive = a.getAttribute("href") === "#" + id;
+      a.classList.toggle("active", isActive);
+      if (isActive) { a.setAttribute("aria-current", "true"); } else { a.removeAttribute("aria-current"); }
+    });
+  }
+
+  if ("IntersectionObserver" in window && sections.length) {
+    var sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { highlight(entry.target.id); }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+    sections.forEach(function (s) { sectionObserver.observe(s); });
+  }
+
+  /* ---------- 6. SCROLL REVEAL ---------- */
+  var revealItems = $$(".reveal");
+  if ("IntersectionObserver" in window) {
+    var revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    revealItems.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    // Very old browsers: just show everything
+    revealItems.forEach(function (el) { el.classList.add("visible"); });
+  }
+
+  /* ---------- 7. HEADER SHADOW + BACK-TO-TOP ---------- */
+  var header = $(".site-header");
+  var toTop = $("#toTop");
+
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    if (header) { header.classList.toggle("scrolled", y > 10); }
+    if (toTop) {
+      if (y > 500) { toTop.hidden = false; requestAnimationFrame(function () { toTop.classList.add("show"); }); }
+      else { toTop.classList.remove("show"); }
+    }
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  if (toTop) {
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      var firstLink = $(".brand");
+      if (firstLink) { firstLink.focus({ preventScroll: true }); }
+    });
+    // Hide it from the layout again after the fade-out finishes
+    toTop.addEventListener("transitionend", function () {
+      if (!toTop.classList.contains("show")) { toTop.hidden = true; }
+    });
+  }
+
+  /* ---------- 8. CONTACT FORM ---------- */
+  var form = $("#contactForm");
+  var statusEl = $("#formStatus");
+
+  // Each rule returns an error message, or "" when the value is fine
+  var rules = {
+    name: function (v) { return v.trim().length >= 2 ? "" : "Please enter your name (at least 2 characters)."; },
+    email: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Please enter a valid email address."; },
+    subject: function (v) { return v.trim().length >= 3 ? "" : "Please enter a subject (at least 3 characters)."; },
+    message: function (v) { return v.trim().length >= 10 ? "" : "Please write a message (at least 10 characters)."; }
+  };
+
+  function validateField(input) {
+    var rule = rules[input.name];
+    if (!rule) { return true; }
+    var message = rule(input.value);
+    var wrapper = input.closest(".field");
+    var errorEl = $("#" + input.id + "-error");
+    if (wrapper) { wrapper.classList.toggle("invalid", message !== ""); }
+    if (errorEl) { errorEl.textContent = message; }
+    input.setAttribute("aria-invalid", message !== "" ? "true" : "false");
+    return message === "";
+  }
+
+  function setStatus(text, type) {
+    if (!statusEl) { return; }
+    statusEl.textContent = text;
+    statusEl.className = "form-status" + (type ? " " + type : "");
+  }
+
+  if (form) {
+    var inputs = $$("input, textarea", form);
+
+    // Validate a field when the user leaves it, and clear the error as they fix it
+    inputs.forEach(function (input) {
+      input.addEventListener("blur", function () { validateField(input); });
+      input.addEventListener("input", function () {
+        if (input.getAttribute("aria-invalid") === "true") { validateField(input); }
+      });
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      setStatus("", "");
+
+      var firstInvalid = null;
+      inputs.forEach(function (input) {
+        if (!validateField(input) && !firstInvalid) { firstInvalid = input; }
+      });
+      if (firstInvalid) {
+        firstInvalid.focus();
+        setStatus("Please fix the highlighted fields.", "fail");
+        return;
+      }
+
+      var data = {
+        name: form.elements.name.value.trim(),
+        email: form.elements.email.value.trim(),
+        subject: form.elements.subject.value.trim(),
+        message: form.elements.message.value.trim()
+      };
+
+      if (FORM_ENDPOINT) {
+        // Real delivery through a form service
+        setStatus("Sending...", "");
+        fetch(FORM_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(data)
+        }).then(function (response) {
+          if (!response.ok) { throw new Error("Request failed"); }
+          form.reset();
+          setStatus("Thank you! Your message has been sent.", "ok");
+        }).catch(function () {
+          setStatus("Sorry, the message could not be sent. Please email me directly at " + CONTACT_EMAIL + ".", "fail");
+        });
+      } else {
+        // No backend configured: open the visitor's email app with the message filled in
+        var body = "Name: " + data.name + "\nEmail: " + data.email + "\n\n" + data.message;
+        window.location.href = "mailto:" + CONTACT_EMAIL +
+          "?subject=" + encodeURIComponent(data.subject) +
+          "&body=" + encodeURIComponent(body);
+        setStatus("Opening your email app. If nothing opens, email me at " + CONTACT_EMAIL + ".", "ok");
+      }
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
